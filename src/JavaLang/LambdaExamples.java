@@ -1,4 +1,4 @@
-package JavaLang.LambdaExpression;
+package JavaLang;
 
 import java.util.Comparator;
 

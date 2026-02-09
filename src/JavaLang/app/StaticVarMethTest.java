@@ -1,6 +1,6 @@
-package JavaLang.LambdaExpression.app;
+package JavaLang.app;
 
-import JavaLang.LambdaExpression.app2.HELLO;
+import JavaLang.app2.HELLO;
 
 public class StaticVarMethTest {
     int something = 9;

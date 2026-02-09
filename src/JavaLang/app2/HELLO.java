@@ -1,4 +1,4 @@
-package JavaLang.LambdaExpression.app2;
+package JavaLang.app2;
 
 public class HELLO {
     int something = 9;
